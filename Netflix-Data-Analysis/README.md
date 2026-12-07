@@ -33,7 +33,7 @@ Dashboard Preview
 
 ## Dashboard Preview
 
-![Netflix Dashboard](Netflix%20Dashboard.png)
+![Netflix Dashboard](Netflix2%20Dashboard.png)
 
 ## Project Files
 
