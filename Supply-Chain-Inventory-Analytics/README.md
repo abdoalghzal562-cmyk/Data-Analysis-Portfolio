@@ -32,6 +32,24 @@ Project Files
 
 Key Insights
 
+## Dashboard Preview
+
+![Supply Chain & Inventory Dashboard](supply%20chain2.png)
+
+## Project Files
+
+- [Download Power BI Dashboard (.pbix)](Supply%20Chain%20Dashboard.pbix)
+- [View Dashboard Screenshot](supply%20chain2.png)
+
+## Tools & Technologies
+
+Power BI | DAX | Power Query | Excel | Data Visualization
+
+---
+
+Created as part of my Data Analysis & Business Intelligence Portfolio.
+
+
 This dashboard provides insights into inventory management, supply chain efficiency, stock availability, and product demand to support better operational decisions.
 
 ---
