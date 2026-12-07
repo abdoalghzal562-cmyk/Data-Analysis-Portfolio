@@ -34,12 +34,12 @@ Key Insights
 
 ## Dashboard Preview
 
-![Supply Chain & Inventory Dashboard](supply%20chain2.png)
+![Supply Chain & Inventory Dashboard](Supply%20Chain2.png)
 
 ## Project Files
 
 - [Download Power BI Dashboard (.pbix)](Supply%20Chain%20Dashboard.pbix)
-- [View Dashboard Screenshot](supply%20chain2.png)
+- [View Dashboard Screenshot](Supply%20Chain2.png)
 
 ## Tools & Technologies
 
