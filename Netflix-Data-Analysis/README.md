@@ -31,6 +31,22 @@ Key Skills Demonstrated
 
 Dashboard Preview
 
+## Dashboard Preview
+
+![Netflix Dashboard](Netflix%20Dashboard.png)
+
+## Project Files
+
+- [Download Power BI Dashboard (.pbix)](Netflix%20Dashboard.pbix)
+- [View Dashboard Screenshot](Netflix%20Dashboard.png)
+
+## Tools & Technologies
+
+Power BI | DAX | Power Query | Data Visualization
+
+---
+Created as part of my Data Analysis & Business Intelligence Portfolio.
+
 Coming Soon!
 
 Project Files
