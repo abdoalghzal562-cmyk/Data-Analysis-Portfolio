@@ -25,6 +25,15 @@ Coming Soon!
 
 Key Skills Demonstrated
 
+## Dashboard Preview
+
+![Amazon Sales Dashboard](Amazon%20Sales2.png)
+
+## Project Files
+
+- [Power BI Dashboard (.pbix)](Amazon%20Sales.pbix)
+- [Dashboard Screenshot](Amazon%20Sales2.png)
+
 - Data Cleaning & Transformation
 - Data Modeling
 - KPI Development
